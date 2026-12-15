@@ -1,7 +1,7 @@
 // Offline support: keeps the app's own files on the phone so it opens without internet.
 // Your entries are kept offline by Firebase itself and sync when you are back online.
 // When you upload a new version of the app, change this number so phones pick it up.
-const VERSION = 'money-book-v1';
+const VERSION = 'money-book-v2';
 const FILES = ['./', './index.html', './firebase-config.js', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable.png'];
 
 self.addEventListener('install', e => {
